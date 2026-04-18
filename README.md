@@ -1,8 +1,5 @@
 # My Project
 
-New additions
+test projects as I worked through some git review in the KubeCraft beginnings. 
 
-
-New stuff, blah blah
-## New Feature
-This is a cool new feature.
+system-deets is a nice little bash script that gives quick glance device details
